@@ -1,0 +1,6 @@
+{
+  "name": "BUY SAFE",
+  "description": "A secure online marketplace with verification, secure escrow payments, ratings, moderation, scam alerts, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
